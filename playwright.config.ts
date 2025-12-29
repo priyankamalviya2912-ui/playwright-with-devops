@@ -99,7 +99,7 @@ export default defineConfig({
           args: ['--disable-web-security'],
           /* --auto-open-devtools-for-tabs option is used to open a test with Network tab for debugging. It can help in analyzing network requests and responses.*/
           // args: ["--disable-web-security","--auto-open-devtools-for-tabs"],
-          slowMo: 0,
+          slowMo: 500,
         },
       },
     },
